@@ -1,0 +1,17 @@
+.venv*/
+.webvenv/
+.cache-keras/
+__pycache__/
+.pytest_cache/
+.coverage
+.env
+.streamlit/secrets.toml
+*.pem
+*.key
+*.log
+
+modelos/*.keras
+reportes/
+evidencias/
+*.pdf
+*.zip

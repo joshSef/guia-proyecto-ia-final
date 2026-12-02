@@ -1,0 +1,13 @@
+**
+!requirements.txt
+!requirements-api.txt
+!README.md
+!pyproject.toml
+!wsgi.py
+!src/
+!src/**
+!data/
+!data/**
+!modelos/
+!modelos/evidencia.keras
+**/__pycache__
