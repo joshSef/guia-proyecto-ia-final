@@ -1,0 +1,8 @@
+{
+  "base_repository": "https://github.com/joshSef/chatbot-reglas-avance-1",
+  "base_commit": "22a5301130f8a366c8195c1090ccd3c0009c9adb",
+  "base_notebook": "notebooks/chatbot_reglas_colab.ipynb",
+  "new_dataset_origin": "sintetico_redactado_con_IA",
+  "scope": "Clasificador de texto; pendientes visión e integración",
+  "split_fixed_before_training": true
+}

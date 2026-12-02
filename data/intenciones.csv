@@ -1,0 +1,133 @@
+id,text,intent,split,origin
+saludo-01,Hola asistente,saludo,train,sintetico_redactado_con_IA
+saludo-02,Buenos días,saludo,train,sintetico_redactado_con_IA
+saludo-03,Buenas tardes,saludo,train,sintetico_redactado_con_IA
+saludo-04,Buenas noches,saludo,train,sintetico_redactado_con_IA
+saludo-05,Qué tal estás,saludo,train,sintetico_redactado_con_IA
+saludo-06,Hola cómo estás,saludo,train,sintetico_redactado_con_IA
+saludo-07,Saludos chatbot,saludo,train,sintetico_redactado_con_IA
+saludo-08,Hey buen día,saludo,train,sintetico_redactado_con_IA
+saludo-09,Hola necesito orientación,saludo,train,sintetico_redactado_con_IA
+saludo-10,Buen día asistente educativo,saludo,train,sintetico_redactado_con_IA
+saludo-11,Hola podemos comenzar,saludo,train,sintetico_redactado_con_IA
+saludo-12,Saludos me puedes ayudar,saludo,train,sintetico_redactado_con_IA
+saludo-13,Buenas quiero consultar algo,saludo,validation,sintetico_redactado_con_IA
+saludo-14,Hola vengo a preguntar,saludo,validation,sintetico_redactado_con_IA
+saludo-15,Qué tal buen día,saludo,validation,sintetico_redactado_con_IA
+saludo-16,Buenas noches asistente,saludo,validation,sintetico_redactado_con_IA
+saludo-17,Hola qué tal todo,saludo,test,sintetico_redactado_con_IA
+saludo-18,Saludos por aquí,saludo,test,sintetico_redactado_con_IA
+saludo-19,Buen día podemos empezar,saludo,test,sintetico_redactado_con_IA
+saludo-20,Buenas tardes quiero empezar,saludo,test,sintetico_redactado_con_IA
+objetivo-01,Cuál es el objetivo del proyecto,objetivo,train,sintetico_redactado_con_IA
+objetivo-02,Para qué sirve este asistente,objetivo,train,sintetico_redactado_con_IA
+objetivo-03,Qué problema resuelve el chatbot,objetivo,train,sintetico_redactado_con_IA
+objetivo-04,Cuál es el propósito del avance,objetivo,train,sintetico_redactado_con_IA
+objetivo-05,Qué meta tiene el trabajo,objetivo,train,sintetico_redactado_con_IA
+objetivo-06,Por qué se desarrolla este proyecto,objetivo,train,sintetico_redactado_con_IA
+objetivo-07,Qué necesidad busca atender,objetivo,train,sintetico_redactado_con_IA
+objetivo-08,Cuál es la finalidad del asistente,objetivo,train,sintetico_redactado_con_IA
+objetivo-09,Qué beneficio ofrece a los estudiantes,objetivo,train,sintetico_redactado_con_IA
+objetivo-10,Qué se pretende lograr con el chatbot,objetivo,train,sintetico_redactado_con_IA
+objetivo-11,Cuál es la razón de crear el asistente,objetivo,train,sintetico_redactado_con_IA
+objetivo-12,Cómo ayuda a reducir el tiempo de búsqueda,objetivo,train,sintetico_redactado_con_IA
+objetivo-13,Qué busca solucionar este proyecto,objetivo,validation,sintetico_redactado_con_IA
+objetivo-14,Cuál es la meta del asistente educativo,objetivo,validation,sintetico_redactado_con_IA
+objetivo-15,Para qué construimos el chatbot,objetivo,validation,sintetico_redactado_con_IA
+objetivo-16,Qué aporta esta solución al estudiante,objetivo,validation,sintetico_redactado_con_IA
+objetivo-17,Qué propósito persigue el trabajo,objetivo,test,sintetico_redactado_con_IA
+objetivo-18,Qué necesidad motiva el desarrollo,objetivo,test,sintetico_redactado_con_IA
+objetivo-19,Qué problema tienen los estudiantes que atiende el asistente,objetivo,test,sintetico_redactado_con_IA
+objetivo-20,Cuál es el beneficio esperado de la solución,objetivo,test,sintetico_redactado_con_IA
+alcance-01,Qué incluye el avance,alcance,train,sintetico_redactado_con_IA
+alcance-02,Qué requisitos debo cubrir,alcance,train,sintetico_redactado_con_IA
+alcance-03,Qué contiene el entregable,alcance,train,sintetico_redactado_con_IA
+alcance-04,Cuáles son los apartados del documento,alcance,train,sintetico_redactado_con_IA
+alcance-05,Qué debo entregar al profesor,alcance,train,sintetico_redactado_con_IA
+alcance-06,Qué queda fuera del alcance,alcance,train,sintetico_redactado_con_IA
+alcance-07,Cuáles son los límites del proyecto,alcance,train,sintetico_redactado_con_IA
+alcance-08,Qué temas puede responder el asistente,alcance,train,sintetico_redactado_con_IA
+alcance-09,Debo incluir una portada en el informe,alcance,train,sintetico_redactado_con_IA
+alcance-10,Qué elementos debe contener el trabajo,alcance,train,sintetico_redactado_con_IA
+alcance-11,Cuáles son los usuarios previstos,alcance,train,sintetico_redactado_con_IA
+alcance-12,El chatbot guarda el historial de conversaciones,alcance,train,sintetico_redactado_con_IA
+alcance-13,Qué apartados lleva el entregable,alcance,validation,sintetico_redactado_con_IA
+alcance-14,Qué funciones no están incluidas,alcance,validation,sintetico_redactado_con_IA
+alcance-15,Qué requisitos tiene el informe,alcance,validation,sintetico_redactado_con_IA
+alcance-16,Hasta dónde llega esta primera versión,alcance,validation,sintetico_redactado_con_IA
+alcance-17,Cuáles son los contenidos obligatorios del documento,alcance,test,sintetico_redactado_con_IA
+alcance-18,Qué debo presentar como entrega,alcance,test,sintetico_redactado_con_IA
+alcance-19,A quién va dirigido este asistente,alcance,test,sintetico_redactado_con_IA
+alcance-20,Se almacenan mis datos personales,alcance,test,sintetico_redactado_con_IA
+tecnologias-01,Qué herramientas usamos,tecnologias,train,sintetico_redactado_con_IA
+tecnologias-02,Qué versión de Python necesito,tecnologias,train,sintetico_redactado_con_IA
+tecnologias-03,Para qué se utiliza NLTK,tecnologias,train,sintetico_redactado_con_IA
+tecnologias-04,Dónde se programa con Colab,tecnologias,train,sintetico_redactado_con_IA
+tecnologias-05,Para qué sirve GitHub en el proyecto,tecnologias,train,sintetico_redactado_con_IA
+tecnologias-06,Cuáles son las bibliotecas necesarias,tecnologias,train,sintetico_redactado_con_IA
+tecnologias-07,Qué tecnología utiliza el chatbot,tecnologias,train,sintetico_redactado_con_IA
+tecnologias-08,Qué software tengo que instalar,tecnologias,train,sintetico_redactado_con_IA
+tecnologias-09,Con qué lenguaje está escrito,tecnologias,train,sintetico_redactado_con_IA
+tecnologias-10,Dónde puedo ejecutar el cuaderno,tecnologias,train,sintetico_redactado_con_IA
+tecnologias-11,Qué dependencias requiere el paquete,tecnologias,train,sintetico_redactado_con_IA
+tecnologias-12,Qué plataforma conserva el código fuente,tecnologias,train,sintetico_redactado_con_IA
+tecnologias-13,Qué librerías se necesitan,tecnologias,validation,sintetico_redactado_con_IA
+tecnologias-14,Qué lenguaje de programación elegimos,tecnologias,validation,sintetico_redactado_con_IA
+tecnologias-15,Dónde desarrollo el notebook,tecnologias,validation,sintetico_redactado_con_IA
+tecnologias-16,Por qué usamos la biblioteca NLTK,tecnologias,validation,sintetico_redactado_con_IA
+tecnologias-17,Qué software permite ejecutar este proyecto,tecnologias,test,sintetico_redactado_con_IA
+tecnologias-18,Qué función cumple GitHub,tecnologias,test,sintetico_redactado_con_IA
+tecnologias-19,Con qué herramienta separo las palabras,tecnologias,test,sintetico_redactado_con_IA
+tecnologias-20,Qué versión del lenguaje es compatible,tecnologias,test,sintetico_redactado_con_IA
+arquitectura-01,Cómo funciona el chatbot,arquitectura,train,sintetico_redactado_con_IA
+arquitectura-02,Cuáles son los componentes de la arquitectura,arquitectura,train,sintetico_redactado_con_IA
+arquitectura-03,Qué ocurre después de escribir una pregunta,arquitectura,train,sintetico_redactado_con_IA
+arquitectura-04,Cómo fluye la información,arquitectura,train,sintetico_redactado_con_IA
+arquitectura-05,Cómo se conectan usuario motor y base de conocimiento,arquitectura,train,sintetico_redactado_con_IA
+arquitectura-06,Qué hace el archivo intents.json,arquitectura,train,sintetico_redactado_con_IA
+arquitectura-07,Cómo se selecciona una respuesta,arquitectura,train,sintetico_redactado_con_IA
+arquitectura-08,Cómo identifica la intención el motor,arquitectura,train,sintetico_redactado_con_IA
+arquitectura-09,Qué sucede cuando empatan dos intenciones,arquitectura,train,sintetico_redactado_con_IA
+arquitectura-10,Cómo se normaliza una consulta,arquitectura,train,sintetico_redactado_con_IA
+arquitectura-11,Qué pasos sigue el sistema para responder,arquitectura,train,sintetico_redactado_con_IA
+arquitectura-12,Dónde se almacenan los patrones y respuestas,arquitectura,train,sintetico_redactado_con_IA
+arquitectura-13,Cómo pasa la entrada a la respuesta,arquitectura,validation,sintetico_redactado_con_IA
+arquitectura-14,Qué componente procesa el mensaje,arquitectura,validation,sintetico_redactado_con_IA
+arquitectura-15,Cómo se organiza la base de conocimiento,arquitectura,validation,sintetico_redactado_con_IA
+arquitectura-16,Qué hace el motor conversacional,arquitectura,validation,sintetico_redactado_con_IA
+arquitectura-17,Cuál es el recorrido de una pregunta dentro del sistema,arquitectura,test,sintetico_redactado_con_IA
+arquitectura-18,Cómo se comunican los componentes,arquitectura,test,sintetico_redactado_con_IA
+arquitectura-19,Cómo decide el bot qué contestar,arquitectura,test,sintetico_redactado_con_IA
+arquitectura-20,Qué función cumplen los patrones del archivo JSON,arquitectura,test,sintetico_redactado_con_IA
+pruebas-01,Cómo pruebo el chatbot,pruebas,train,sintetico_redactado_con_IA
+pruebas-02,Qué evidencias debo guardar,pruebas,train,sintetico_redactado_con_IA
+pruebas-03,Cómo ejecuto pytest,pruebas,train,sintetico_redactado_con_IA
+pruebas-04,Cuántas conversaciones debo comprobar,pruebas,train,sintetico_redactado_con_IA
+pruebas-05,Cómo valido las respuestas,pruebas,train,sintetico_redactado_con_IA
+pruebas-06,Qué casos de prueba necesito,pruebas,train,sintetico_redactado_con_IA
+pruebas-07,Cómo verifico el fallback,pruebas,train,sintetico_redactado_con_IA
+pruebas-08,Dónde guardo los resultados de ejecución,pruebas,train,sintetico_redactado_con_IA
+pruebas-09,Qué significa la cobertura de pruebas,pruebas,train,sintetico_redactado_con_IA
+pruebas-10,Cómo detecto errores en las intenciones,pruebas,train,sintetico_redactado_con_IA
+pruebas-11,Cómo compruebo que una respuesta es correcta,pruebas,train,sintetico_redactado_con_IA
+pruebas-12,Cómo documento una limitación observada,pruebas,train,sintetico_redactado_con_IA
+pruebas-13,Cómo conservar evidencia de las conversaciones,pruebas,validation,sintetico_redactado_con_IA
+pruebas-14,Qué debo revisar en las pruebas funcionales,pruebas,validation,sintetico_redactado_con_IA
+pruebas-15,Cómo se validan los resultados,pruebas,validation,sintetico_redactado_con_IA
+pruebas-16,Cómo medir errores del chatbot,pruebas,validation,sintetico_redactado_con_IA
+pruebas-17,Qué consultas uso para evaluar el asistente,pruebas,test,sintetico_redactado_con_IA
+pruebas-18,Cómo registro respuestas completas para demostrar su funcionamiento,pruebas,test,sintetico_redactado_con_IA
+pruebas-19,Cómo verifico que las pruebas pasan,pruebas,test,sintetico_redactado_con_IA
+pruebas-20,Cómo analizo los fallos observados,pruebas,test,sintetico_redactado_con_IA
+fuera-validation-01,Cuál es el clima de mañana,fallback,validation,sintetico_redactado_con_IA
+fuera-validation-02,Compra una pizza,fallback,validation,sintetico_redactado_con_IA
+fuera-validation-03,Cuánto vale el dólar,fallback,validation,sintetico_redactado_con_IA
+fuera-validation-04,Dame una receta de cocina,fallback,validation,sintetico_redactado_con_IA
+fuera-validation-05,Hola quiero reservar un hotel,fallback,validation,sintetico_redactado_con_IA
+fuera-validation-06,Explícame la arquitectura romana,fallback,validation,sintetico_redactado_con_IA
+fuera-test-01,Va a llover en Mérida,fallback,test,sintetico_redactado_con_IA
+fuera-test-02,Reserva un vuelo para mañana,fallback,test,sintetico_redactado_con_IA
+fuera-test-03,Dime el resultado del fútbol,fallback,test,sintetico_redactado_con_IA
+fuera-test-04,Recomienda una película,fallback,test,sintetico_redactado_con_IA
+fuera-test-05,Hola quiero comprar zapatos,fallback,test,sintetico_redactado_con_IA
+fuera-test-06,Qué pruebas médicas detectan diabetes,fallback,test,sintetico_redactado_con_IA
